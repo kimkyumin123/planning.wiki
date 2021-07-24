@@ -1,1 +1,4 @@
-Welcome to the planning wiki!
+- 회의록
+  - [1주차 회의록](https://github.com/kimkyumin123/planning/wiki/1주차-회의록)
+  - [2주차 회의록](https://github.com/kimkyumin123/planning/wiki/2주차-회의록)
+  - [3주차 회의록](https://github.com/kimkyumin123/planning/wiki/3주차-회의록)
